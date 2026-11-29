@@ -277,3 +277,12 @@ main>section>.wrap{position:relative;z-index:1}
 .hero__latin{margin-bottom:34px}
 .btn{white-space:nowrap}
 @media (max-width:620px){.hero__actions .btn{flex:1 1 100%}.hero__latin{margin-bottom:24px}}
+
+/* ---------- publishing contract: safe gutters, content-sized hero, visible at rest ---------- */
+:root{color-scheme:light}
+.wrap{width:auto;max-width:1168px;margin-inline:auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+@media (max-width:620px){.wrap{width:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
+.nav{top:env(safe-area-inset-top,0px)}
+.hero{min-height:0;padding-top:calc(env(safe-area-inset-top,0px) + 150px);padding-bottom:120px;margin-top:calc(-1 * env(safe-area-inset-top,0px))}
+.reveal{opacity:.25}
+a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:999px}
